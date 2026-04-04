@@ -1,0 +1,747 @@
+_ansible_facts_gathered: true
+ansible_all_ipv4_addresses:
+- 172.16.65.30
+ansible_all_ipv6_addresses:
+- fe80::20c:29ff:fea8:ac4c
+ansible_apparmor:
+  status: disabled
+ansible_architecture: x86_64
+ansible_bios_date: 07/21/2025
+ansible_bios_vendor: VMware, Inc.
+ansible_bios_version: VMW201.00V.24866131.B64.2507211911
+ansible_board_asset_tag: NA
+ansible_board_name: 440BX Desktop Reference Platform
+ansible_board_serial: NA
+ansible_board_vendor: Intel Corporation
+ansible_board_version: None
+ansible_chassis_asset_tag: No Asset Tag
+ansible_chassis_serial: NA
+ansible_chassis_vendor: No Enclosure
+ansible_chassis_version: N/A
+ansible_cmdline:
+  BOOT_IMAGE: (hd0,gpt2)/vmlinuz-5.14.0-611.27.1.el9_7.x86_64
+  crashkernel: 1G-2G:192M,2G-64G:256M,64G-:512M
+  rd.lvm.lv: rhel_client1-vm-rhel9/swap
+  resume: /dev/mapper/rhel_client1--vm--rhel9-swap
+  ro: true
+  root: /dev/mapper/rhel_client1--vm--rhel9-root
+ansible_date_time:
+  date: '2026-04-03'
+  day: '03'
+  epoch: '1775215278'
+  epoch_int: '1775215278'
+  hour: '16'
+  iso8601: '2026-04-03T11:21:18Z'
+  iso8601_basic: 20260403T165118939549
+  iso8601_basic_short: 20260403T165118
+  iso8601_micro: '2026-04-03T11:21:18.939549Z'
+  minute: '51'
+  month: '04'
+  second: '18'
+  time: '16:51:18'
+  tz: IST
+  tz_dst: IST
+  tz_offset: '+0530'
+  weekday: Friday
+  weekday_number: '5'
+  weeknumber: '13'
+  year: '2026'
+ansible_default_ipv4:
+  address: 172.16.65.30
+  alias: ens160
+  broadcast: 172.16.255.255
+  gateway: 172.16.65.2
+  interface: ens160
+  macaddress: 00:0c:29:a8:ac:4c
+  mtu: 1500
+  netmask: 255.255.0.0
+  network: 172.16.0.0
+  prefix: '16'
+  type: ether
+ansible_default_ipv6: {}
+ansible_device_links:
+  ids:
+    dm-0:
+    - dm-name-rhel_client1--vm--rhel9-root
+    - dm-uuid-LVM-rliC8inQCEeDzlyvYt4qTYR6XxGRxG1MqzaLAdrWHXY2WEah1ayX4mlyz3k5wIQp
+    dm-1:
+    - dm-name-rhel_client1--vm--rhel9-swap
+    - dm-uuid-LVM-rliC8inQCEeDzlyvYt4qTYR6XxGRxG1MAGKCvqx93ozmTuGY1aOWcFCukMPuBXMR
+    nvme0n1:
+    - nvme-VMware_Virtual_NVMe_Disk_VMware_NVME_0000
+    - nvme-VMware_Virtual_NVMe_Disk_VMware_NVME_0000_1
+    - nvme-eui.4a41cec250a99f1e000c296f333457a9
+    nvme0n1p1:
+    - nvme-VMware_Virtual_NVMe_Disk_VMware_NVME_0000-part1
+    - nvme-VMware_Virtual_NVMe_Disk_VMware_NVME_0000_1-part1
+    - nvme-eui.4a41cec250a99f1e000c296f333457a9-part1
+    nvme0n1p2:
+    - nvme-VMware_Virtual_NVMe_Disk_VMware_NVME_0000-part2
+    - nvme-VMware_Virtual_NVMe_Disk_VMware_NVME_0000_1-part2
+    - nvme-eui.4a41cec250a99f1e000c296f333457a9-part2
+    nvme0n1p3:
+    - lvm-pv-uuid-76JXFf-5qNR-CWSv-m1Z4-H1sg-Hqdw-UwLWzf
+    - nvme-VMware_Virtual_NVMe_Disk_VMware_NVME_0000-part3
+    - nvme-VMware_Virtual_NVMe_Disk_VMware_NVME_0000_1-part3
+    - nvme-eui.4a41cec250a99f1e000c296f333457a9-part3
+    sr0:
+    - ata-VMware_Virtual_SATA_CDRW_Drive_01000000000000000001
+  labels: {}
+  masters:
+    nvme0n1p3:
+    - dm-0
+    - dm-1
+  uuids:
+    dm-0:
+    - 2a58f4ee-3eb3-4ee1-aaab-32cdda1b646a
+    dm-1:
+    - 0f917e6f-2f01-4729-bc4e-df7eefcb6cff
+    nvme0n1p1:
+    - DB19-DA3B
+    nvme0n1p2:
+    - 37512476-b1a8-44ad-9460-05af62f97ec6
+ansible_devices:
+  dm-0:
+    holders: []
+    host: ''
+    links:
+      ids:
+      - dm-name-rhel_client1--vm--rhel9-root
+      - dm-uuid-LVM-rliC8inQCEeDzlyvYt4qTYR6XxGRxG1MqzaLAdrWHXY2WEah1ayX4mlyz3k5wIQp
+      labels: []
+      masters: []
+      uuids:
+      - 2a58f4ee-3eb3-4ee1-aaab-32cdda1b646a
+    model: null
+    partitions: {}
+    removable: '0'
+    rotational: '0'
+    sas_address: null
+    sas_device_handle: null
+    scheduler_mode: ''
+    sectors: 34414592
+    sectorsize: '512'
+    size: 16.41 GB
+    support_discard: '0'
+    vendor: null
+    virtual: 1
+  dm-1:
+    holders: []
+    host: ''
+    links:
+      ids:
+      - dm-name-rhel_client1--vm--rhel9-swap
+      - dm-uuid-LVM-rliC8inQCEeDzlyvYt4qTYR6XxGRxG1MAGKCvqx93ozmTuGY1aOWcFCukMPuBXMR
+      labels: []
+      masters: []
+      uuids:
+      - 0f917e6f-2f01-4729-bc4e-df7eefcb6cff
+    model: null
+    partitions: {}
+    removable: '0'
+    rotational: '0'
+    sas_address: null
+    sas_device_handle: null
+    scheduler_mode: ''
+    sectors: 4194304
+    sectorsize: '512'
+    size: 2.00 GB
+    support_discard: '0'
+    vendor: null
+    virtual: 1
+  nvme0n1:
+    holders: []
+    host: 'Non-Volatile memory controller: VMware NVMe SSD Controller'
+    links:
+      ids:
+      - nvme-VMware_Virtual_NVMe_Disk_VMware_NVME_0000
+      - nvme-VMware_Virtual_NVMe_Disk_VMware_NVME_0000_1
+      - nvme-eui.4a41cec250a99f1e000c296f333457a9
+      labels: []
+      masters: []
+      uuids: []
+    model: VMware Virtual NVMe Disk
+    partitions:
+      nvme0n1p1:
+        holders: []
+        links:
+          ids:
+          - nvme-VMware_Virtual_NVMe_Disk_VMware_NVME_0000-part1
+          - nvme-VMware_Virtual_NVMe_Disk_VMware_NVME_0000_1-part1
+          - nvme-eui.4a41cec250a99f1e000c296f333457a9-part1
+          labels: []
+          masters: []
+          uuids:
+          - DB19-DA3B
+        sectors: 1228800
+        sectorsize: 512
+        size: 600.00 MB
+        start: '2048'
+        uuid: DB19-DA3B
+      nvme0n1p2:
+        holders: []
+        links:
+          ids:
+          - nvme-VMware_Virtual_NVMe_Disk_VMware_NVME_0000-part2
+          - nvme-VMware_Virtual_NVMe_Disk_VMware_NVME_0000_1-part2
+          - nvme-eui.4a41cec250a99f1e000c296f333457a9-part2
+          labels: []
+          masters: []
+          uuids:
+          - 37512476-b1a8-44ad-9460-05af62f97ec6
+        sectors: 2097152
+        sectorsize: 512
+        size: 1.00 GB
+        start: '1230848'
+        uuid: 37512476-b1a8-44ad-9460-05af62f97ec6
+      nvme0n1p3:
+        holders:
+        - rhel_client1--vm--rhel9-swap
+        - rhel_client1--vm--rhel9-root
+        links:
+          ids:
+          - lvm-pv-uuid-76JXFf-5qNR-CWSv-m1Z4-H1sg-Hqdw-UwLWzf
+          - nvme-VMware_Virtual_NVMe_Disk_VMware_NVME_0000-part3
+          - nvme-VMware_Virtual_NVMe_Disk_VMware_NVME_0000_1-part3
+          - nvme-eui.4a41cec250a99f1e000c296f333457a9-part3
+          labels: []
+          masters:
+          - dm-0
+          - dm-1
+          uuids: []
+        sectors: 38612992
+        sectorsize: 512
+        size: 18.41 GB
+        start: '3328000'
+        uuid: null
+    removable: '0'
+    rotational: '0'
+    sas_address: null
+    sas_device_handle: null
+    scheduler_mode: none
+    sectors: 41943040
+    sectorsize: '512'
+    size: 20.00 GB
+    support_discard: '0'
+    vendor: null
+    virtual: 1
+  sr0:
+    holders: []
+    host: 'SATA controller: VMware SATA AHCI controller'
+    links:
+      ids:
+      - ata-VMware_Virtual_SATA_CDRW_Drive_01000000000000000001
+      labels: []
+      masters: []
+      uuids: []
+    model: VMware SATA CD01
+    partitions: {}
+    removable: '1'
+    rotational: '0'
+    sas_address: null
+    sas_device_handle: null
+    scheduler_mode: mq-deadline
+    sectors: 2097151
+    sectorsize: '512'
+    size: 1024.00 MB
+    support_discard: '0'
+    vendor: NECVMWar
+    virtual: 1
+ansible_distribution: RedHat
+ansible_distribution_file_parsed: true
+ansible_distribution_file_path: /etc/redhat-release
+ansible_distribution_file_search_string: Red Hat
+ansible_distribution_file_variety: RedHat
+ansible_distribution_major_version: '9'
+ansible_distribution_release: Plow
+ansible_distribution_version: '9.7'
+ansible_dns:
+  nameservers:
+  - 172.16.65.2
+ansible_domain: ''
+ansible_effective_group_id: 1000
+ansible_effective_user_id: 1000
+ansible_ens160:
+  active: true
+  device: ens160
+  features:
+    esp_hw_offload: off [fixed]
+    esp_tx_csum_hw_offload: off [fixed]
+    generic_receive_offload: 'on'
+    generic_segmentation_offload: 'on'
+    highdma: 'on'
+    hsr_dup_offload: off [fixed]
+    hsr_fwd_offload: off [fixed]
+    hsr_tag_ins_offload: off [fixed]
+    hsr_tag_rm_offload: off [fixed]
+    hw_tc_offload: off [fixed]
+    l2_fwd_offload: off [fixed]
+    large_receive_offload: 'on'
+    loopback: off [fixed]
+    macsec_hw_offload: off [fixed]
+    ntuple_filters: off [fixed]
+    receive_hashing: 'on'
+    rx_all: off [fixed]
+    rx_checksumming: 'on'
+    rx_fcs: off [fixed]
+    rx_gro_hw: off [fixed]
+    rx_gro_list: 'off'
+    rx_udp_gro_forwarding: 'off'
+    rx_udp_tunnel_port_offload: off [fixed]
+    rx_vlan_filter: on [fixed]
+    rx_vlan_offload: 'on'
+    rx_vlan_stag_filter: off [fixed]
+    rx_vlan_stag_hw_parse: off [fixed]
+    scatter_gather: 'on'
+    tcp_segmentation_offload: 'on'
+    tls_hw_record: off [fixed]
+    tls_hw_rx_offload: off [fixed]
+    tls_hw_tx_offload: off [fixed]
+    tx_checksum_fcoe_crc: off [fixed]
+    tx_checksum_ip_generic: 'on'
+    tx_checksum_ipv4: off [fixed]
+    tx_checksum_ipv6: off [fixed]
+    tx_checksum_sctp: off [fixed]
+    tx_checksumming: 'on'
+    tx_esp_segmentation: off [fixed]
+    tx_fcoe_segmentation: off [fixed]
+    tx_gre_csum_segmentation: off [fixed]
+    tx_gre_segmentation: off [fixed]
+    tx_gso_list: off [fixed]
+    tx_gso_partial: off [fixed]
+    tx_gso_robust: off [fixed]
+    tx_ipxip4_segmentation: off [fixed]
+    tx_ipxip6_segmentation: off [fixed]
+    tx_nocache_copy: 'off'
+    tx_scatter_gather: 'on'
+    tx_scatter_gather_fraglist: off [fixed]
+    tx_sctp_segmentation: off [fixed]
+    tx_tcp6_segmentation: 'on'
+    tx_tcp_ecn_segmentation: off [fixed]
+    tx_tcp_mangleid_segmentation: 'off'
+    tx_tcp_segmentation: 'on'
+    tx_tunnel_remcsum_segmentation: off [fixed]
+    tx_udp_segmentation: off [fixed]
+    tx_udp_tnl_csum_segmentation: off [fixed]
+    tx_udp_tnl_segmentation: off [fixed]
+    tx_vlan_offload: 'on'
+    tx_vlan_stag_hw_insert: off [fixed]
+    vlan_challenged: off [fixed]
+  hw_timestamp_filters: []
+  ipv4:
+    address: 172.16.65.30
+    broadcast: 172.16.255.255
+    netmask: 255.255.0.0
+    network: 172.16.0.0
+    prefix: '16'
+  ipv6:
+  - address: fe80::20c:29ff:fea8:ac4c
+    prefix: '64'
+    scope: link
+  macaddress: 00:0c:29:a8:ac:4c
+  module: vmxnet3
+  mtu: 1500
+  pciid: '0000:03:00.0'
+  promisc: false
+  speed: 10000
+  timestamping: []
+  type: ether
+ansible_env:
+  BASH_FUNC_which%%: "() {  ( alias;\n eval ${which_declare} ) | /usr/bin/which --tty-only\
+    \ --read-alias --read-functions --show-tilde --show-dot $@\n}"
+  DBUS_SESSION_BUS_ADDRESS: unix:path=/run/user/1000/bus
+  DEBUGINFOD_IMA_CERT_PATH: '/etc/keys/ima:'
+  HOME: /home/punit
+  LANG: en_IN.UTF-8
+  LESSOPEN: '||/usr/bin/lesspipe.sh %s'
+  LOGNAME: punit
+  LS_COLORS: 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=01;37;41:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=01;36:*.au=01;36:*.flac=01;36:*.m4a=01;36:*.mid=01;36:*.midi=01;36:*.mka=01;36:*.mp3=01;36:*.mpc=01;36:*.ogg=01;36:*.ra=01;36:*.wav=01;36:*.oga=01;36:*.opus=01;36:*.spx=01;36:*.xspf=01;36:'
+  MOTD_SHOWN: pam
+  PATH: /home/punit/.local/bin:/home/punit/bin:/usr/local/bin:/usr/bin:/usr/local/sbin:/usr/sbin
+  PWD: /home/punit
+  SELINUX_LEVEL_REQUESTED: ''
+  SELINUX_ROLE_REQUESTED: ''
+  SELINUX_USE_CURRENT_RANGE: ''
+  SHELL: /bin/bash
+  SHLVL: '1'
+  SSH_CLIENT: 172.16.65.1 32966 22
+  SSH_CONNECTION: 172.16.65.1 32966 172.16.65.30 22
+  SSH_TTY: /dev/pts/0
+  TERM: xterm-256color
+  USER: punit
+  XDG_DATA_DIRS: /home/punit/.local/share/flatpak/exports/share:/var/lib/flatpak/exports/share:/usr/local/share:/usr/share
+  XDG_RUNTIME_DIR: /run/user/1000
+  XDG_SESSION_CLASS: user
+  XDG_SESSION_ID: '34'
+  XDG_SESSION_TYPE: tty
+  _: /usr/bin/python3
+  which_declare: declare -f
+ansible_fibre_channel_wwn: []
+ansible_fips: false
+ansible_flags:
+- fpu
+- vme
+- de
+- pse
+- tsc
+- msr
+- pae
+- mce
+- cx8
+- apic
+- sep
+- mtrr
+- pge
+- mca
+- cmov
+- pat
+- pse36
+- clflush
+- mmx
+- fxsr
+- sse
+- sse2
+- syscall
+- nx
+- mmxext
+- fxsr_opt
+- pdpe1gb
+- rdtscp
+- lm
+- constant_tsc
+- rep_good
+- nopl
+- xtopology
+- tsc_reliable
+- nonstop_tsc
+- cpuid
+- extd_apicid
+- tsc_known_freq
+- pni
+- pclmulqdq
+- ssse3
+- fma
+- cx16
+- sse4_1
+- sse4_2
+- x2apic
+- movbe
+- popcnt
+- aes
+- xsave
+- avx
+- f16c
+- rdrand
+- hypervisor
+- lahf_lm
+- extapic
+- cr8_legacy
+- abm
+- sse4a
+- misalignsse
+- 3dnowprefetch
+- osvw
+- topoext
+- ssbd
+- ibrs
+- ibpb
+- vmmcall
+- fsgsbase
+- tsc_adjust
+- bmi1
+- avx2
+- smep
+- bmi2
+- erms
+- invpcid
+- rdseed
+- adx
+- smap
+- clflushopt
+- clwb
+- sha_ni
+- xsaveopt
+- xsavec
+- xgetbv1
+- xsaves
+- user_shstk
+- clzero
+- wbnoinvd
+- arat
+- umip
+- pku
+- ospke
+- vaes
+- vpclmulqdq
+- rdpid
+- overflow_recov
+- succor
+- fsrm
+ansible_form_factor: Other
+ansible_fqdn: client1-vm-rhel9
+ansible_hostname: client1-vm-rhel9
+ansible_hostnqn: nqn.2014-08.org.nvmexpress:uuid:85544d56-d336-497a-c489-9b598ca8ac4c
+ansible_interfaces:
+- ens160
+- lo
+ansible_is_chroot: false
+ansible_iscsi_iqn: ''
+ansible_kernel: 5.14.0-611.27.1.el9_7.x86_64
+ansible_kernel_version: '#1 SMP PREEMPT_DYNAMIC Tue Jan 20 05:28:20 EST 2026'
+ansible_lo:
+  active: true
+  device: lo
+  features:
+    esp_hw_offload: off [fixed]
+    esp_tx_csum_hw_offload: off [fixed]
+    generic_receive_offload: 'on'
+    generic_segmentation_offload: 'on'
+    highdma: on [fixed]
+    hsr_dup_offload: off [fixed]
+    hsr_fwd_offload: off [fixed]
+    hsr_tag_ins_offload: off [fixed]
+    hsr_tag_rm_offload: off [fixed]
+    hw_tc_offload: off [fixed]
+    l2_fwd_offload: off [fixed]
+    large_receive_offload: off [fixed]
+    loopback: on [fixed]
+    macsec_hw_offload: off [fixed]
+    ntuple_filters: off [fixed]
+    receive_hashing: off [fixed]
+    rx_all: off [fixed]
+    rx_checksumming: on [fixed]
+    rx_fcs: off [fixed]
+    rx_gro_hw: off [fixed]
+    rx_gro_list: 'off'
+    rx_udp_gro_forwarding: 'off'
+    rx_udp_tunnel_port_offload: off [fixed]
+    rx_vlan_filter: off [fixed]
+    rx_vlan_offload: off [fixed]
+    rx_vlan_stag_filter: off [fixed]
+    rx_vlan_stag_hw_parse: off [fixed]
+    scatter_gather: 'on'
+    tcp_segmentation_offload: 'on'
+    tls_hw_record: off [fixed]
+    tls_hw_rx_offload: off [fixed]
+    tls_hw_tx_offload: off [fixed]
+    tx_checksum_fcoe_crc: off [fixed]
+    tx_checksum_ip_generic: on [fixed]
+    tx_checksum_ipv4: off [fixed]
+    tx_checksum_ipv6: off [fixed]
+    tx_checksum_sctp: on [fixed]
+    tx_checksumming: 'on'
+    tx_esp_segmentation: off [fixed]
+    tx_fcoe_segmentation: off [fixed]
+    tx_gre_csum_segmentation: off [fixed]
+    tx_gre_segmentation: off [fixed]
+    tx_gso_list: 'on'
+    tx_gso_partial: off [fixed]
+    tx_gso_robust: off [fixed]
+    tx_ipxip4_segmentation: off [fixed]
+    tx_ipxip6_segmentation: off [fixed]
+    tx_nocache_copy: off [fixed]
+    tx_scatter_gather: on [fixed]
+    tx_scatter_gather_fraglist: on [fixed]
+    tx_sctp_segmentation: 'on'
+    tx_tcp6_segmentation: 'on'
+    tx_tcp_ecn_segmentation: 'on'
+    tx_tcp_mangleid_segmentation: 'on'
+    tx_tcp_segmentation: 'on'
+    tx_tunnel_remcsum_segmentation: off [fixed]
+    tx_udp_segmentation: 'on'
+    tx_udp_tnl_csum_segmentation: off [fixed]
+    tx_udp_tnl_segmentation: off [fixed]
+    tx_vlan_offload: off [fixed]
+    tx_vlan_stag_hw_insert: off [fixed]
+    vlan_challenged: on [fixed]
+  hw_timestamp_filters: []
+  ipv4:
+    address: 127.0.0.1
+    broadcast: ''
+    netmask: 255.0.0.0
+    network: 127.0.0.0
+    prefix: '8'
+  ipv6:
+  - address: ::1
+    prefix: '128'
+    scope: host
+  mtu: 65536
+  promisc: false
+  timestamping: []
+  type: loopback
+ansible_loadavg:
+  15m: 0.0
+  1m: 0.0
+  5m: 0.0
+ansible_local:
+  local:
+    localfacts:
+      type: client
+ansible_locally_reachable_ips:
+  ipv4:
+  - 127.0.0.0/8
+  - 127.0.0.1
+  - 172.16.65.30
+  ipv6:
+  - ::1
+  - fe80::20c:29ff:fea8:ac4c
+ansible_lsb: {}
+ansible_lvm: N/A
+ansible_machine: x86_64
+ansible_machine_id: 8057c809960e44aa9c53e435b3d05c2f
+ansible_memfree_mb: 347
+ansible_memory_mb:
+  nocache:
+    free: 1004
+    used: 670
+  real:
+    free: 347
+    total: 1674
+    used: 1327
+  swap:
+    cached: 0
+    free: 2044
+    total: 2047
+    used: 3
+ansible_memtotal_mb: 1674
+ansible_mounts:
+- block_available: 2532405
+  block_size: 4096
+  block_total: 4285440
+  block_used: 1753035
+  device: /dev/mapper/rhel_client1--vm--rhel9-root
+  dump: 0
+  fstype: xfs
+  inode_available: 8397064
+  inode_total: 8603648
+  inode_used: 206584
+  mount: /
+  options: rw,seclabel,relatime,attr2,inode64,logbufs=8,logbsize=32k,noquota
+  passno: 0
+  size_available: 10372730880
+  size_total: 17553162240
+  uuid: 2a58f4ee-3eb3-4ee1-aaab-32cdda1b646a
+- block_available: 182911
+  block_size: 4096
+  block_total: 245760
+  block_used: 62849
+  device: /dev/nvme0n1p2
+  dump: 0
+  fstype: xfs
+  inode_available: 524265
+  inode_total: 524288
+  inode_used: 23
+  mount: /boot
+  options: rw,seclabel,relatime,attr2,inode64,logbufs=8,logbsize=32k,noquota
+  passno: 0
+  size_available: 749203456
+  size_total: 1006632960
+  uuid: 37512476-b1a8-44ad-9460-05af62f97ec6
+- block_available: 151405
+  block_size: 4096
+  block_total: 153296
+  block_used: 1891
+  device: /dev/nvme0n1p1
+  dump: 0
+  fstype: vfat
+  inode_available: 0
+  inode_total: 0
+  inode_used: 0
+  mount: /boot/efi
+  options: rw,relatime,fmask=0077,dmask=0077,codepage=437,iocharset=ascii,shortname=winnt,errors=remount-ro
+  passno: 0
+  size_available: 620154880
+  size_total: 627900416
+  uuid: DB19-DA3B
+ansible_nodename: client1-vm-rhel9
+ansible_os_family: RedHat
+ansible_pkg_mgr: dnf
+ansible_proc_cmdline:
+  BOOT_IMAGE: (hd0,gpt2)/vmlinuz-5.14.0-611.27.1.el9_7.x86_64
+  crashkernel: 1G-2G:192M,2G-64G:256M,64G-:512M
+  rd.lvm.lv:
+  - rhel_client1-vm-rhel9/root
+  - rhel_client1-vm-rhel9/swap
+  resume: /dev/mapper/rhel_client1--vm--rhel9-swap
+  ro: true
+  root: /dev/mapper/rhel_client1--vm--rhel9-root
+ansible_processor:
+- '0'
+- AuthenticAMD
+- AMD Ryzen 7 PRO 6850U with Radeon Graphics
+- '1'
+- AuthenticAMD
+- AMD Ryzen 7 PRO 6850U with Radeon Graphics
+ansible_processor_cores: 1
+ansible_processor_count: 2
+ansible_processor_nproc: 2
+ansible_processor_threads_per_core: 1
+ansible_processor_vcpus: 2
+ansible_product_name: VMware20,1
+ansible_product_serial: NA
+ansible_product_uuid: NA
+ansible_product_version: None
+ansible_python:
+  executable: /usr/bin/python3
+  has_sslcontext: true
+  type: cpython
+  version:
+    major: 3
+    micro: 25
+    minor: 9
+    releaselevel: final
+    serial: 0
+  version_info:
+  - 3
+  - 9
+  - 25
+  - final
+  - 0
+ansible_python_version: 3.9.25
+ansible_real_group_id: 1000
+ansible_real_user_id: 1000
+ansible_selinux:
+  config_mode: enforcing
+  mode: enforcing
+  policyvers: 33
+  status: enabled
+  type: targeted
+ansible_selinux_python_present: true
+ansible_service_mgr: systemd
+ansible_ssh_host_key_ecdsa_public: AAAAE2VjZHNhLXNoYTItbmlzdHAyNTYAAAAIbmlzdHAyNTYAAABBBHilp40YdOS6uFBWnK5yh9eKxctpxCc2gX/B1djSo95SWhAwrpP1WLtzVctDromk4iPwwi41wLqXeCstBTcR9Jc=
+ansible_ssh_host_key_ecdsa_public_keytype: ecdsa-sha2-nistp256
+ansible_ssh_host_key_ed25519_public: AAAAC3NzaC1lZDI1NTE5AAAAIHhoSWXPtasKgyheOvtHJKdU/JYY4rVFu00sNM6S4QcZ
+ansible_ssh_host_key_ed25519_public_keytype: ssh-ed25519
+ansible_ssh_host_key_rsa_public: AAAAB3NzaC1yc2EAAAADAQABAAABgQC45d0thHpEUCbmaqkHbGXb0Sloq7ShyHIbbnSaVoTSxzdN/4Z+SdMkUAchtYiF9UeWjZPR5tv/rEnPDWEBlOejc17mOx0yydlBykyaDXVd7LG7k5pXLrTjOfLFSCE3SmHYMbGgNBeTHWTaM6uWnQLQht4mulLuzvZnhztgsTlJucvydG422bcfY9LRu3NZd47wGPTBbgw8RdvYZbeuQEEK+QVytOc8GrqvxeyTH5zQPlBokV8hI1XGGRzVapp7NOfGDS/3x4YCnSKShCTtn5EtXopSfFt7lltZmYVFyW61u8S+s+XhRhIrp4NinuW/czDC5d+4zpS8uyKxzGDw4E1BchAjQDe0yns0QIudoGzfZob4TPNSkBUF6wsx37Ari0mVvhSBklsgkOEHRMVkm4N4N660s6FXGoDJIsYYh5CUVLnkki6K0L8dM18dEn2hSscpWvU5VCY2Gni/LFgfk5Y1DJHMoOcjeUy6BtxoLfcip0wsBRoaCIg62wIfUBp2DR0=
+ansible_ssh_host_key_rsa_public_keytype: ssh-rsa
+ansible_swapfree_mb: 2044
+ansible_swaptotal_mb: 2047
+ansible_system: Linux
+ansible_system_capabilities:
+- ''
+ansible_system_capabilities_enforced: 'True'
+ansible_system_vendor: VMware, Inc.
+ansible_systemd:
+  features: +PAM +AUDIT +SELINUX -APPARMOR +IMA +SMACK +SECCOMP +GCRYPT +GNUTLS +OPENSSL
+    +ACL +BLKID +CURL +ELFUTILS +FIDO2 +IDN2 -IDN -IPTC +KMOD +LIBCRYPTSETUP +LIBFDISK
+    +PCRE2 -PWQUALITY +P11KIT -QRENCODE +TPM2 +BZIP2 +LZ4 +XZ +ZLIB +ZSTD -BPF_FRAMEWORK
+    +XKBCOMMON +UTMP +SYSVINIT default-hierarchy=unified
+  version: 252
+ansible_uptime_seconds: 25045
+ansible_user_dir: /home/punit
+ansible_user_gecos: Punit Arya
+ansible_user_gid: 1000
+ansible_user_id: punit
+ansible_user_shell: /bin/bash
+ansible_user_uid: 1000
+ansible_userspace_architecture: x86_64
+ansible_userspace_bits: '64'
+ansible_virtualization_role: guest
+ansible_virtualization_tech_guest:
+- VMware
+ansible_virtualization_tech_host: []
+ansible_virtualization_type: VMware
+gather_subset:
+- all
+module_setup: true
+
